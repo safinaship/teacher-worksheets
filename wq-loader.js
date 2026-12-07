@@ -1,4 +1,1 @@
-(function(){var V="1796575400",A="1796611684",D="1796578800";var h=document.head;
-function css(u){var l=document.createElement("link");l.rel="stylesheet";l.href=u;h.appendChild(l)}
-function js(u,m,cb){var s=document.createElement("script");if(m)s.type="module";s.src=u;if(cb)s.onload=cb;h.appendChild(s);return s}
-css("wq-fonts-1796587754.css");css("wq-css-"+A+".css");js("wq-d5-"+D+".js",false,function(){js("wq-d6-"+V+".js",false,function(){js("wq-app-"+A+".js",true)})});})();
+(function(){var r=document.getElementById("root");if(r){r.innerHTML='<div dir="rtl" style="font-family:sans-serif;max-width:420px;margin:12vh auto;padding:24px;text-align:center;color:#1f3a6e;font-weight:700;border:1.5px solid #1f3a6e;border-radius:10px">ورقة معلم للمعلمين فقط. افتح رابط التفعيل الذي وصلك.<br><a href="./" style="display:inline-block;margin-top:14px;color:#fff;background:#1f3a6e;padding:8px 18px;border-radius:6px;text-decoration:none">فتح صفحة الكود</a></div>'}})();
