@@ -54,7 +54,7 @@ function ask(code){
 function run(K,pl){
  return crypto.subtle.importKey("raw",b64u(K),"AES-GCM",false,["decrypt"]).then(function(key){
   function dec(urls){return Promise.all(urls.map(load)).then(function(ts){var t=ts.join("");var a=b64u(t.replace(/\s+/g,""));return crypto.subtle.decrypt({name:"AES-GCM",iv:a.slice(0,12)},key,a.slice(12))}).then(function(b){return new TextDecoder().decode(b)})}
-  return Promise.all([dec(["wq-e5-1796579900.txt"]),dec(["wq-e6a-"+V+".txt","wq-e6b-"+V+".txt"]),dec(["wq-ep-1796699869.txt"])])
+  return Promise.all([dec(["wq-e5-1796579900.txt"]),dec(["wq-e6a-"+V+".txt","wq-e6b-"+V+".txt"]),dec(["wq-ep-1796700617.txt"])])
  }).then(function(r){
   r.forEach(function(src){var s=document.createElement("script");s.text=src;document.head.appendChild(s)});
   root.innerHTML="";
