@@ -1,5 +1,5 @@
 (function(){
-var API="https://wq-license.hasmplatformsa.workers.dev",V="1796778000",APPV="1796778000",PUB={"kty":"EC","crv":"P-256","x":"tG775jemo4X-EF4YwPATXrHkipReSvAcxJ-v91yr4rs","y":"RfzRbZkVVN5_ijeGi9NuaZubrfNbY3m5ZEqoF_rxnho"},LS="wq_lic_v2";
+var API="https://wq-license.hasmplatformsa.workers.dev",V="1796580200",APPV="1796778000",PUB={"kty":"EC","crv":"P-256","x":"tG775jemo4X-EF4YwPATXrHkipReSvAcxJ-v91yr4rs","y":"RfzRbZkVVN5_ijeGi9NuaZubrfNbY3m5ZEqoF_rxnho"},LS="wq_lic_v2";
 var root=document.getElementById("root");
 function b64u(s){s=s.replace(/-/g,"+").replace(/_/g,"/");while(s.length%4)s+="=";var b=atob(s),a=new Uint8Array(b.length);for(var i=0;i<b.length;i++)a[i]=b.charCodeAt(i);return a}
 function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
