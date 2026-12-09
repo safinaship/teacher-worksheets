@@ -58,7 +58,7 @@ function ask(code){
 function run(K,pl){
  return crypto.subtle.importKey("raw",b64u(K),"AES-GCM",false,["decrypt"]).then(function(key){
   function dec(urls){return Promise.all(urls.map(load)).then(function(ts){var t=ts.join("");var a=b64u(t.replace(/\s+/g,""));return crypto.subtle.decrypt({name:"AES-GCM",iv:a.slice(0,12)},key,a.slice(12))}).then(function(b){return new TextDecoder().decode(b)})}
-  return Promise.all([dec(["wq-e5-1796579900.txt"]),dec(["wq-e6a-"+V+".txt","wq-e6b-"+V+".txt"]),dec(["wq-ep-1796971000-0.txt","wq-ep-1796971000-1.txt","wq-ep-1796971000-2.txt","wq-ep-1796971000-3.txt","wq-ep-1796971000-4.txt","wq-ep-1796971000-5.txt","wq-ep-1796971000-6.txt","wq-ep-1796971000-7.txt","wq-ep-1796971000-8.txt"])].concat([["wq-ep3-1796996000-0.txt","wq-ep3-1796996000-1.txt","wq-ep3-1796996000-2.txt","wq-ep3-1796996000-3.txt"],["wq-ep4-1796996000-0.txt"],["wq-ep5-1796997000-0.txt","wq-ep5-1796997000-1.txt"]].map(dec)))
+  return Promise.all([dec(["wq-e5-1796579900.txt"]),dec(["wq-e6a-"+V+".txt","wq-e6b-"+V+".txt"]),dec(["wq-ep-1796971000-0.txt","wq-ep-1796971000-1.txt","wq-ep-1796971000-2.txt","wq-ep-1796971000-3.txt","wq-ep-1796971000-4.txt","wq-ep-1796971000-5.txt","wq-ep-1796971000-6.txt","wq-ep-1796971000-7.txt","wq-ep-1796971000-8.txt"])].concat([["wq-ep3-1796996000-0.txt","wq-ep3-1796996000-1.txt","wq-ep3-1796996000-2.txt","wq-ep3-1796996000-3.txt"],["wq-ep4-1796996000-0.txt"],["wq-ep5-1796997000-0.txt","wq-ep5-1796997000-1.txt","wq-ep5-1796997000-2.txt"]].map(dec)))
  }).then(function(r){
   r.forEach(function(src){var s=document.createElement("script");s.text=src;document.head.appendChild(s)});
   root.innerHTML="";
