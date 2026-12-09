@@ -46,7 +46,6 @@
 .zh .hg{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
 .zh h1{font-size:40px;line-height:1.45;margin:0 0 16px;color:var(--p);font-weight:700}
 .zh .lead{font-size:18px;color:var(--mu);margin:0 0 28px}
-.zh a.sec{text-decoration:none;display:inline-block}
 .zh .btns{display:flex;gap:12px;flex-wrap:wrap}
 .zh .pill{display:inline-block;background:#E0ECF8;color:var(--p2);font-weight:600;font-size:14px;padding:4px 14px;border-radius:99px;margin-bottom:16px}
 .zh section.s{padding:72px 0}
@@ -69,7 +68,7 @@
 .zh .wa{display:inline-flex;align-items:center;gap:10px;background:var(--p);color:#fff;text-decoration:none;font-weight:700;font-size:16px;padding:12px 24px;border-radius:12px}
 .zh .login{max-width:480px;margin:0 auto;background:#fff;border:1px solid var(--bd);border-radius:20px;padding:28px;box-shadow:0 10px 30px rgba(15,23,42,.10)}
 .zh .login h2{text-align:center;font-size:24px}
-.zh .login textarea{width:100%;font-size:14px;padding:12px;border:1.5px solid var(--bd);border-radius:12px;font-family:monospace;margin:12px 0}
+.zh .login input.code{width:100%;font-size:16px;padding:14px;border:1.5px solid var(--bd);border-radius:12px;font-family:monospace;margin:12px 0 8px;text-align:center}.zh .login .pst{display:block;margin:0 auto 12px;background:#fff;color:var(--p);border:1.5px solid var(--bd);border-radius:12px;padding:9px 18px;font-weight:700;font-size:15px;cursor:pointer}.zh .card a.dl{display:inline-block;margin-top:14px;font-weight:800;color:#fff;background:var(--p);border-radius:12px;padding:11px 18px;text-decoration:none;font-size:15px}.zh .login textarea{width:100%;font-size:14px;padding:12px;border:1.5px solid var(--bd);border-radius:12px;font-family:monospace;margin:12px 0}
 .zh .login .cta{width:100%}
 .zh footer{background:var(--p);color:#CBD5E1;padding:28px 0;font-size:14px;text-align:center}
 .zh .mock{background:#fff;border:1px solid var(--bd);border-radius:20px;box-shadow:0 24px 60px rgba(11,42,74,.18);overflow:hidden;direction:rtl}
@@ -87,7 +86,8 @@
 .zh .mk-pg i{display:block;height:8px;border-radius:4px;background:#E2E8F0;margin-top:8px}
 .zh .mk-go{background:var(--a);color:#fff;font-weight:700;font-size:14px;text-align:center;padding:10px;border-radius:10px}
 
-.zh .g.c2{grid-template-columns:repeat(2,1fr)}.zh .g.t{grid-template-columns:repeat(12,1fr)}.zh .g.t .card{grid-column:span 4}.zh .g.t .card:nth-child(n+4){grid-column:span 3}
+.zh .g.c2{grid-template-columns:repeat(2,1fr)}
+.zh .g.c3{grid-template-columns:repeat(3,1fr)}.zh .g.t{grid-template-columns:repeat(12,1fr)}.zh .g.t .card{grid-column:span 4}.zh .g.t .card:nth-child(n+4){grid-column:span 3}
 .zh .dd{position:relative}
 .zh .dd>button{display:flex;align-items:center;gap:6px}
 .zh .dd>button:after{content:"";width:7px;height:7px;border-inline-end:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px)}
@@ -100,7 +100,7 @@
 .zh .burger{display:none;background:#fff;border:1.5px solid var(--bd);border-radius:10px;width:42px;height:42px;cursor:pointer;align-items:center;justify-content:center}
 @media(max-width:860px){
 .zh .g.t .card,.zh .g.t .card:nth-child(n+4){grid-column:span 12}
-.zh .burger{display:flex}.zh .g.c2{grid-template-columns:1fr}
+.zh .burger{display:flex}.zh .g.c2,.zh .g.c3{grid-template-columns:1fr}
 .zh nav{display:none;position:absolute;top:68px;inset-inline:0;background:#fff;border-bottom:1px solid var(--bd);flex-direction:column;padding:12px 20px 16px;box-shadow:0 18px 30px rgba(15,23,42,.10)}
 .zh nav.open{display:flex}
 .zh .menu{display:block;position:static;box-shadow:none;border:0;padding:0 0 0 0;min-width:0}
@@ -112,7 +112,6 @@
 .zh .hg{grid-template-columns:1fr;gap:32px}.zh h1{font-size:32px}.zh .g,.zh .steps{grid-template-columns:1fr}
 .zh .hb{justify-content:space-between}.zh .hero{padding:40px 0}.zh section.s{padding:48px 0}.zh h2{font-size:26px}
 .zh .hb .cta{margin-inline-start:auto;padding:9px 16px;font-size:15px}}
-@media(max-width:380px){.zh .hb{gap:8px}.zh .logo{font-size:17px;gap:8px}.zh .logo i{width:32px;height:32px}.zh .hb .cta{padding:8px 12px;font-size:14px}.zh .w{padding:0 14px}}
 </style>
 <style>#ld{display:none;font-family:sans-serif;text-align:center;padding:40px 16px;color:#1f3a6e;font-weight:700}.wq-boot #ld{display:block}.wq-boot #pre{display:none}</style>
 </head>
