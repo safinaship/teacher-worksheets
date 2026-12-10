@@ -1,6 +1,6 @@
 /* زاد المعلم: service worker. Caches the app shell on this device only. */
-const V = 'wq-pwa-1797001000';
-const SHELL = ['./', 'index.html', 'wq-cairo.css', 'wq-css-1797001000.css', 'wq-gate2-1797001000.js', 'wq-app-1797001000.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'pwa.js'];
+const V = 'wq-pwa-1797002000';
+const SHELL = ['./', 'index.html', 'wq-cairo.css', 'wq-css-1797002000.css', 'wq-gate2-1797002000.js', 'wq-app-1797002000.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'pwa.js'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(V).then((c) => Promise.all(SHELL.map((u) => c.add(new Request(u, { cache: 'reload' })).catch(() => null)))).then(() => self.skipWaiting()));
 });
